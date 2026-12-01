@@ -1,0 +1,1 @@
+import{a as e,i as t,o as n,r,t as i}from"./firebase-CRZSv78j.js";var a=new r;a.setCustomParameters({prompt:`select_account`});var o={signIn:()=>e(i,a),signOut:()=>n(i),email:()=>i.currentUser?.email??null,watch:e=>t(i,e)};export{o as session};
